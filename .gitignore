@@ -1,0 +1,16 @@
+data/
+.tools/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+frontend/dist/
+renderer-remotion/.bundle/
+renderer-remotion/.bundle-tmp-*/
+renderer-remotion/.bundle-old-*/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
